@@ -4,6 +4,8 @@
 
 [前往发行页下载](https://github.com/yuwenlong/jh-build/releases/latest) · [查看 v1.1.0 发布说明](https://github.com/yuwenlong/jh-build/releases/tag/v1.1.0)
 
+社区友链 · [LINUX DO](https://linux.do/)
+
 - [怎么玩](#怎么玩)
 - [下载与开站](#下载与开站)
 - [经典 ASP 版与 Go 版江湖](#经典-asp-版与-go-版江湖)
