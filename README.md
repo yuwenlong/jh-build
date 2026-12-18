@@ -6,8 +6,6 @@ Jianghu Chat is a self-hosted, text-based browser game set in a world of martial
 
 [Download the latest release](https://github.com/yuwenlong/jh-build/releases/latest) · [Read the v1.1.2 release notes](https://github.com/yuwenlong/jh-build/releases/tag/v1.1.2)
 
-Community link · [LINUX DO](https://linux.do/)
-
 - [How to Play](#how-to-play)
 - [Download and Setup](#download-and-setup)
 - [Classic ASP and Go Compared](#classic-asp-and-go-compared)
